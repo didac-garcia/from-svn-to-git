@@ -35,7 +35,3 @@ La Guía se centra en los **conceptos**: qué cambia respecto a SVN y por qué. 
 
 - La migración técnica de los repositorios de SVN a Git.
 - Temas avanzados (`rebase`, `cherry-pick`, `stash`, submódulos…). Cuando los necesites, la documentación oficial o una IA te los explicarán mejor con tu caso concreto delante.
-
-## Licencia
-
-[MIT](https://github.com/didac-garcia/from-svn-to-git/blob/main/LICENSE)
