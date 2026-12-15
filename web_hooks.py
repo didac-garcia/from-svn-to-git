@@ -10,8 +10,20 @@ SOLO_GITHUB = re.compile(r"<!-- solo-github -->.*?<!-- /solo-github -->\n?", re.
 # su fondo (oscuro sobre azul en modo claro, claro sobre amarillo en modo oscuro). En esos
 # diagramas sustituimos el CSS de Material por uno que solo conserva su tipografía, y las
 # etiquetas recuperan los colores de Mermaid.
+# Mermaid, en cambio, pinta para fondo claro la línea discontinua de cada rama y las etiquetas
+# de los commits, que en modo oscuro apenas se ven. Esas las pintamos con colores de Material,
+# que cambian con el modo: la línea como las de vida de los diagramas de secuencia, y las
+# etiquetas como el código en línea.
 GITGRAPH = re.compile(r"^```mermaid\n(?=gitGraph\b)", re.MULTILINE)
-GITGRAPH_INIT = '%%{init: {"themeCSS": "text { font-family: var(--md-mermaid-font-family); }"}}%%\n'
+GITGRAPH_CSS = " ".join(
+    [
+        "text { font-family: var(--md-mermaid-font-family); }",
+        ".branch { stroke: var(--md-default-fg-color--lighter); }",
+        ".commit-label { fill: var(--md-code-fg-color); }",
+        ".commit-label-bkg { fill: var(--md-code-bg-color); opacity: 1; }",
+    ]
+)
+GITGRAPH_INIT = '%%{init: {"themeCSS": "' + GITGRAPH_CSS + '"}}%%\n'
 
 
 def on_page_markdown(markdown, **kwargs):
