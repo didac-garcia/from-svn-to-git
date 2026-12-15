@@ -15,7 +15,7 @@ flowchart TD
 Vuelve a dejar el archivo como estaba en el último commit. **Los cambios se pierden.** Es el `svn revert` de toda la vida.
 
 - **En TortoiseGit:** botón derecho → TortoiseGit → **Revert…**
-- **Comando que verás:** `git restore archivo`
+- **Comando que verás:** `git restore <archivo>`
 
 Ojo: en TortoiseGit se llama *Revert*, como en SVN, pero el comando `git revert` es otra cosa (ver más abajo).
 
@@ -35,7 +35,7 @@ Se crea un **commit nuevo** que hace exactamente lo contrario del commit indicad
 - **En TortoiseGit:** **Show log** → botón derecho sobre el commit → **Revert change by this commit**. Después, **Push**.
 - **Comando que verás:** `git revert <hash>`
 
-> Si la IA propone `git reset --hard` para "deshacer", para: **borra sin preguntar** todo lo que no esté en un commit. Ver el [capítulo 10](10-ia-y-git.md).
+> Si la IA propone `git reset --hard` para "deshacer", para: **borra sin preguntar** todo lo que no esté en un commit.
 
 ---
 

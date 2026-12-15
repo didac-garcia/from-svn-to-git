@@ -29,7 +29,7 @@ En TortoiseSVN conseguías algo parecido marcando y desmarcando casillas en el d
 
 | Paso | En TortoiseGit | Comando que verás | Equivale en SVN a |
 |---|---|---|---|
-| 1. Obtener el repositorio (solo la primera vez) | **Git Clone…** | `git clone URL` | `svn checkout` |
+| 1. Obtener el repositorio (solo la primera vez) | **Git Clone…** | `git clone <url>` | `svn checkout` |
 | 2. Actualizar antes de empezar | **Pull…** | `git pull` | `svn update` |
 | 3. Ver qué has cambiado | Iconos del Explorador, **Diff** | `git status`, `git diff` | `svn status`, `svn diff` |
 | 4. Guardar los cambios | **Git Commit → "rama"…** (marca archivos, escribe el mensaje) | `git add …` + `git commit -m "…"` | `svn commit`, pero **solo en local** |

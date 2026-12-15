@@ -11,7 +11,7 @@ Equivalencias rápidas. Para entender el porqué de cada una, consulta la [Guía
 | Repositorio (en el servidor) | Repositorio remoto (`origin`, en GitHub) **+** tu repositorio local |
 | Copia de trabajo | Carpeta de trabajo (*working directory*) |
 | `trunk` | `main` |
-| `branches/x` | Rama `x` (no es una carpeta) |
+| `branches/<rama>` | Rama `<rama>` (no es una carpeta) |
 | Revisión `r1500` | Commit `a3f9c21` (hash) |
 | `HEAD` (última revisión del servidor) | `HEAD` (commit en el que estás **tú**) |
 | — | Área de preparación (*staging*) |
@@ -19,9 +19,11 @@ Equivalencias rápidas. Para entender el porqué de cada una, consulta la [Guía
 
 ## Comandos
 
+> Lo que va entre `< >` lo sustituyes por tu valor, sin los `< >`: `git switch <rama>` → `git switch corrige-iva`.
+
 | Quiero… | SVN / TortoiseSVN | Git | TortoiseGit |
 |---|---|---|---|
-| Descargar un proyecto | `svn checkout URL` / *SVN Checkout…* | `git clone URL` | *Git Clone…* |
+| Descargar un proyecto | `svn checkout <url>` / *SVN Checkout…* | `git clone <url>` | *Git Clone…* |
 | Traer cambios del servidor | `svn update` / *SVN Update* | `git pull` | *Pull…* |
 | Ver qué he cambiado | `svn status` | `git status` | Iconos / *Check for modifications* |
 | Ver las líneas cambiadas | `svn diff` | `git diff` | *Diff* |
@@ -30,21 +32,19 @@ Equivalencias rápidas. Para entender el porqué de cada una, consulta la [Guía
 | Guardar los cambios | `svn commit` | `git commit` | *Git Commit → "rama"…* |
 | Publicar en el servidor | (incluido en `svn commit`) | `git push` | *Push…* |
 | Guardar y publicar a la vez | `svn commit` | `git commit` + `git push` | *Commit & Push* |
-| Descartar cambios locales | `svn revert` / *Revert…* | `git restore archivo` | *Revert…* |
-| Deshacer un commit ya publicado | `svn merge -c -1500` | `git revert hash` | *Show log → Revert change by this commit* |
+| Descartar cambios locales | `svn revert` / *Revert…* | `git restore <archivo>` | *Revert…* |
+| Deshacer un commit ya publicado | `svn merge -c -<revisión>` | `git revert <hash>` | *Show log → Revert change by this commit* |
 | Ver el historial | `svn log` / *Show log* | `git log --oneline` | *Show log* |
 | Borrar un archivo | `svn delete` | `git rm` | *Delete* |
 | Mover o renombrar | `svn move` | `git mv` | *Rename…* |
-| Crear una rama | `svn copy trunk branches/x` | `git switch -c x` | *Create Branch…* |
-| Cambiar de rama | `svn switch URL` | `git switch x` | *Switch/Checkout…* |
-| Publicar una rama nueva | (ya está en el servidor) | `git push -u origin x` | *Push…* |
-| Mezclar una rama | `svn merge` | `git merge x` (o un Pull Request) | *Merge…* |
-| Marcar un conflicto como resuelto | `svn resolve` / *Resolved…* | `git add archivo` | *Mark as resolved* |
-| Ver el código de una revisión antigua | `svn update -r 1500` | `git switch --detach hash` | *Switch/Checkout…* → commit |
+| Crear una rama | `svn copy trunk branches/<rama>` | `git switch -c <rama>` | *Create Branch…* |
+| Cambiar de rama | `svn switch <url>` | `git switch <rama>` | *Switch/Checkout…* |
+| Publicar una rama nueva | (ya está en el servidor) | `git push -u origin <rama>` | *Push…* |
+| Mezclar una rama | `svn merge` | `git merge <rama>` (o un Pull Request) | *Merge…* |
+| Marcar un conflicto como resuelto | `svn resolve` / *Resolved…* | `git add <archivo>` | *Mark as resolved* |
 | Ignorar archivos | `svn:ignore` / *Add to ignore list* | archivo `.gitignore` | *Add to ignore list* |
-| Bloquear un archivo | `svn lock` | — (Git LFS tiene bloqueos) | — |
 
-## Falsos amigos
+## Mismo nombre, distinto significado
 
 | Palabra | En SVN significa | En Git significa |
 |---|---|---|

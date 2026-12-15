@@ -36,4 +36,4 @@ En SVN puedes hacer commit solo de una subcarpeta. En Git el commit es del **rep
 
 ---
 
-[← Anterior](08-gitignore.md) · [Siguiente: Usar la IA con Git →](10-ia-y-git.md)
+[← Anterior](08-gitignore.md) · [Volver al índice](../README.md)
