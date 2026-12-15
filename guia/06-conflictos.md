@@ -4,11 +4,11 @@ Un conflicto aparece cuando dos personas cambian **las mismas líneas** de un ar
 
 ## Cuándo aparecen
 
-- Al hacer `git pull`, si alguien subió cambios en las mismas líneas que tú.
-- Al hacer `git merge` de una rama.
-- Al traerte `main` a tu rama (`git pull origin main`).
+- Al hacer **Pull**, si alguien subió cambios en las mismas líneas que tú.
+- Al traerte `main` a tu rama.
+- Al mezclar una rama.
 
-Git te lo dice claramente:
+Git lo avisa claramente, con un mensaje como:
 
 ```text
 CONFLICT (content): Merge conflict in Facturas.pas
@@ -30,41 +30,25 @@ Dentro del archivo, Git marca la zona en conflicto:
 - Entre `<<<<<<< HEAD` y `=======`: **tu versión** (la de la rama en la que estás).
 - Entre `=======` y `>>>>>>>`: **la versión que llega**.
 
-## Resolverlo
-
-### Con TortoiseGit (recomendado)
+## Resolverlo con TortoiseGit
 
 1. Los archivos en conflicto aparecen con un icono de advertencia.
 2. Botón derecho sobre el archivo → TortoiseGit → **Edit conflicts**. Se abre TortoiseGitMerge, prácticamente igual que TortoiseMerge de SVN.
 3. Elige qué bloque se queda (o combina ambos), guarda y marca **Mark as resolved**.
-4. Cuando no queden conflictos, haz **commit** (TortoiseGit ya trae un mensaje de merge preparado) y después **push**.
+4. Cuando no queden conflictos, haz **commit** (TortoiseGit ya trae un mensaje preparado) y después **Push**.
 
-### Con la línea de comandos
+Si te lías, mientras no hayas hecho ese commit puedes volver a como estabas: botón derecho → TortoiseGit → **Abort Merge**.
 
-```bash
-git status                     # lista los archivos en conflicto ("both modified")
-# edita cada archivo: deja el código correcto y borra las marcas <<<<<<<, =======, >>>>>>>
-git add Facturas.pas           # marca el archivo como resuelto
-git commit                     # cierra el merge
-git push
-```
+## Si el conflicto lo resuelve la IA
 
-## Si te lías: abortar
-
-Mientras no hayas hecho el commit final, puedes volver a como estabas antes del merge:
-
-```bash
-git merge --abort
-```
-
-> TortoiseGit: botón derecho → TortoiseGit → **Abort Merge**.
+La IA puede resolver conflictos, pero **revisa el resultado** antes de dar el commit por bueno: es fácil que se quede con una versión y descarte cambios de un compañero sin avisar. Comprueba con **Diff** que no han quedado marcas `<<<<<<<` y que el código tiene sentido.
 
 ## Cómo tener menos conflictos
 
-- **Haz `pull` a menudo** y, si trabajas en una rama, tráete `main` con frecuencia.
+- **Haz Pull a menudo** y, si trabajas en una rama, tráete `main` con frecuencia.
 - **Ramas cortas**: una rama que vive dos días da muchos menos conflictos que una que vive dos meses.
 - **Commits pequeños y centrados**: no mezcles una corrección con un reformateo masivo del archivo.
-- **No reformatees archivos enteros** si no es necesario: cada línea reformateada es un posible conflicto para otro.
+- **No reformatees archivos enteros** si no es necesario (tampoco dejes que la IA lo haga): cada línea reformateada es un posible conflicto para otro.
 
 ---
 

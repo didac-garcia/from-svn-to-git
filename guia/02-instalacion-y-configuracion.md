@@ -4,8 +4,8 @@
 
 Necesitas dos programas, **en este orden**:
 
-1. **Git for Windows**: <https://git-scm.com/download/win>. Es Git en sí. Incluye la consola *Git Bash* y el gestor de credenciales.
-2. **TortoiseGit**: <https://tortoisegit.org/download/>. Es el equivalente de TortoiseSVN: menús con el botón derecho en el Explorador de Windows. Usa por debajo el Git instalado en el paso 1.
+1. **Git for Windows**: <https://git-scm.com/download/win>. Es Git en sí. Lo usan por debajo TortoiseGit, tu IDE y las herramientas de IA.
+2. **TortoiseGit**: <https://tortoisegit.org/download/>. Es el equivalente de TortoiseSVN: menús con el botón derecho en el Explorador de Windows.
 
 Salvo que te indiquen otra cosa, en el instalador de Git for Windows puedes dejar las opciones por defecto.
 
@@ -13,28 +13,25 @@ Salvo que te indiquen otra cosa, en el instalador de Git for Windows puedes deja
 
 ## Configurar tu identidad
 
-Git firma cada commit con un nombre y un correo. Configúralos **una vez** por equipo:
+Git firma cada commit con un nombre y un correo. Se configura **una vez** por equipo.
 
-```bash
-git config --global user.name "Nombre Apellido"
-git config --global user.email "tu-correo@empresa.com"
-```
+En TortoiseGit: botón derecho → TortoiseGit → **Settings → Git**, y rellena *Name* y *Email*.
 
 Usa el **mismo correo que tengas en GitHub**, para que tus commits aparezcan asociados a tu cuenta.
 
-## Ajuste recomendado
+> **Comandos equivalentes**, por si te los propone la IA: `git config --global user.name "…"` y `git config --global user.email "…"`.
+
+## Un ajuste recomendado
+
+Para que, al hacer Pull con cambios tuyos y del servidor a la vez, Git los mezcle sin mostrar un error que confunde mucho al principio, ejecuta una vez (o pídeselo a la IA):
 
 ```bash
-# Al hacer pull, si hay cambios tuyos y del servidor, mezclarlos con un merge
-# (evita un aviso de Git que confunde mucho al principio)
 git config --global pull.rebase false
 ```
 
-En TortoiseGit todo esto está en *botón derecho → TortoiseGit → Settings → Git*.
-
 ## Autenticarte en GitHub
 
-No necesitas configurar claves a mano. La primera vez que hagas `push` o `clone` de un repo privado, el **Git Credential Manager** (incluido en Git for Windows) abrirá el navegador para que inicies sesión en GitHub. A partir de ahí recuerda la sesión, y TortoiseGit usa la misma.
+No necesitas configurar claves a mano. La primera vez que te conectes a GitHub (al clonar o al hacer push), se abrirá el navegador para que inicies sesión. A partir de ahí la sesión queda recordada, tanto para TortoiseGit como para cualquier otra herramienta que use Git.
 
 ---
 
