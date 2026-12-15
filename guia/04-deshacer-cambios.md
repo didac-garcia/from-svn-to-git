@@ -15,7 +15,7 @@ flowchart TD
 Vuelve a dejar el archivo como estaba en el último commit. **Los cambios se pierden.** Es el `svn revert` de toda la vida.
 
 - **En TortoiseGit:** botón derecho → TortoiseGit → **Revert…**
-- **Comando que verás:** `git restore archivo`
+- **Comando que verás:** `git restore <archivo>`
 
 Ojo: en TortoiseGit se llama *Revert*, como en SVN, pero el comando `git revert` es otra cosa (ver más abajo).
 
