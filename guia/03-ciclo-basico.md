@@ -1,6 +1,6 @@
 # 3. El ciclo básico
 
-> **Cómo leer los comandos de esta Guía.** No hace falta que los teclees ni que los memorices: el día a día lo harás con TortoiseGit o te lo hará la IA. Aparecen para que **los reconozcas** cuando la IA los proponga o los ejecute, y sepas qué van a hacer.
+> **Cómo leer los comandos de esta Guía.** No hace falta que los teclees ni que los memorices: el día a día se lo pedirás a un **agente de IA**, y si prefieres hacerlo a mano tienes TortoiseGit. Los comandos aparecen para que **los reconozcas** cuando el agente los ejecute y sepas qué está haciendo.
 
 ## Las tres zonas (y el servidor)
 
@@ -23,17 +23,21 @@ flowchart LR
 
 Para hacer commits con sentido. Si has tocado cinco archivos pero tres son de una corrección y dos de otra, puedes hacer un commit con los tres primeros y otro con los otros dos.
 
+Con el agente basta con decirle qué va en cada commit: *«haz un commit con la corrección del IVA y otro con el cambio del informe»*. Él se encarga del staging.
+
 En TortoiseSVN conseguías algo parecido marcando y desmarcando casillas en el diálogo de commit. **TortoiseGit funciona igual**: las casillas del diálogo de commit son el staging.
 
 ## Un día normal
 
-| Paso | En TortoiseGit | Comando que verás | Equivale en SVN a |
+Cada paso se lo pides al agente con tus palabras (*«actualiza»*, *«¿qué he cambiado?»*, *«haz commit y súbelo»*). La tabla te dice qué comando usará, a qué equivale en SVN y, si prefieres hacerlo a mano, dónde está en TortoiseGit.
+
+| Paso | Comando que verás | Equivale en SVN a | A mano en TortoiseGit |
 |---|---|---|---|
-| 1. Obtener el repositorio (solo la primera vez) | **Git Clone…** | `git clone <url>` | `svn checkout` |
-| 2. Actualizar antes de empezar | **Pull…** | `git pull` | `svn update` |
-| 3. Ver qué has cambiado | Iconos del Explorador, **Diff** | `git status`, `git diff` | `svn status`, `svn diff` |
-| 4. Guardar los cambios | **Git Commit → "rama"…** (marca archivos, escribe el mensaje) | `git add …` + `git commit -m "…"` | `svn commit`, pero **solo en local** |
-| 5. Publicar | **Push…** (o **Commit & Push** en el desplegable del botón *Commit*) | `git push` | La segunda mitad de `svn commit` |
+| 1. Obtener el repositorio (solo la primera vez) | `git clone <url>` | `svn checkout` | **Git Clone…** |
+| 2. Actualizar antes de empezar | `git pull` | `svn update` | **Pull…** |
+| 3. Ver qué has cambiado | `git status`, `git diff` | `svn status`, `svn diff` | Iconos del Explorador, **Diff** |
+| 4. Guardar los cambios | `git add …` + `git commit -m "…"` | `svn commit`, pero **solo en local** | **Git Commit → "rama"…** (marca archivos, escribe el mensaje) |
+| 5. Publicar | `git push` | La segunda mitad de `svn commit` | **Push…** (o **Commit & Push** en el desplegable del botón *Commit*) |
 
 Lo importante:
 
@@ -42,13 +46,15 @@ Lo importante:
 
 ### Si el push es rechazado
 
-Si alguien ha subido cambios después de tu último pull, GitHub rechaza el push con un mensaje tipo *"Updates were rejected because the remote contains work that you do not have locally"*. No pasa nada: haz **Pull** (trae y mezcla sus cambios con los tuyos) y vuelve a hacer **Push**.
+Si alguien ha subido cambios después de tu último pull, GitHub rechaza el push con un mensaje tipo *"Updates were rejected because the remote contains work that you do not have locally"*. No pasa nada: hay que hacer pull (trae y mezcla sus cambios con los tuyos) y volver a hacer push. Normalmente el agente lo hace solo; a mano, **Pull** y **Push** en TortoiseGit.
 
 Es lo mismo que en SVN cuando te decía *"out of date"* y tenías que hacer update antes de commit.
 
 ## Ver el historial
 
-En TortoiseGit: botón derecho → TortoiseGit → **Show log**. Es casi idéntico al de TortoiseSVN.
+Pregúntale al agente: *«¿qué ha cambiado en Facturas.pas este mes y quién lo hizo?»*. Usará `git log` y te lo resumirá.
+
+Si prefieres verlo tú, en TortoiseGit: botón derecho → TortoiseGit → **Show log**. Es casi idéntico al de TortoiseSVN.
 
 <!-- solo-github -->
 ---

@@ -2,6 +2,8 @@
 
 Git tiene varias formas de "deshacer" y **no son intercambiables**. Lo que toca depende de **dónde está** el cambio que quieres deshacer.
 
+Al agente de IA basta con decirle qué quieres deshacer y él elige la forma adecuada. Este capítulo es para que entiendas qué hace en cada caso.
+
 ```mermaid
 flowchart TD
     Q{¿Dónde está<br/>el cambio?}
@@ -14,8 +16,9 @@ flowchart TD
 
 Vuelve a dejar el archivo como estaba en el último commit. **Los cambios se pierden.** Es el `svn revert` de toda la vida.
 
-- **En TortoiseGit:** botón derecho → TortoiseGit → **Revert…**
+- **Al agente:** *«descarta mis cambios en Facturas.pas»*.
 - **Comando que verás:** `git restore <archivo>`
+- **A mano en TortoiseGit:** botón derecho → TortoiseGit → **Revert…**
 
 Ojo: en TortoiseGit se llama *Revert*, como en SVN, pero el comando `git revert` es otra cosa (ver más abajo).
 
@@ -23,8 +26,9 @@ Ojo: en TortoiseGit se llama *Revert*, como en SVN, pero el comando `git revert`
 
 Para cuando te has dejado un archivo o el mensaje tiene una errata.
 
-- **En TortoiseGit:** en el diálogo de commit, marca **Amend Last Commit**.
+- **Al agente:** *«añade este archivo al último commit»* o *«corrige el mensaje del último commit»*.
 - **Comando que verás:** `git commit --amend`
+- **A mano en TortoiseGit:** en el diálogo de commit, marca **Amend Last Commit**.
 
 **Solo si no has hecho push.** Si ya lo subiste, otros pueden tener ese commit y reescribirlo les causará problemas.
 
@@ -32,10 +36,11 @@ Para cuando te has dejado un archivo o el mensaje tiene una errata.
 
 Se crea un **commit nuevo** que hace exactamente lo contrario del commit indicado. El historial no se reescribe: queda constancia de que se hizo y se deshizo. Es la forma segura con commits compartidos.
 
-- **En TortoiseGit:** **Show log** → botón derecho sobre el commit → **Revert change by this commit**. Después, **Push**.
+- **Al agente:** *«deshaz el commit de ayer que cambió el cálculo del IVA y súbelo»*.
 - **Comando que verás:** `git revert <hash>`
+- **A mano en TortoiseGit:** **Show log** → botón derecho sobre el commit → **Revert change by this commit**. Después, **Push**.
 
-> Si la IA propone `git reset --hard` para "deshacer", para: **borra sin preguntar** todo lo que no esté en un commit.
+> También verás `git reset --hard`. Deshace hasta el último commit y **borra sin preguntar** todo lo que no esté en un commit, así que úsalo solo si de verdad quieres tirar esos cambios.
 
 <!-- solo-github -->
 ---
