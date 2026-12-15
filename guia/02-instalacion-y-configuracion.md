@@ -14,7 +14,7 @@ winget install --id Git.Git -e
 winget install --id TortoiseGit.TortoiseGit -e
 ```
 
-En el instalador de Git for Windows **deja las opciones por defecto**. En concreto, la de finales de línea ("Checkout Windows-style, commit Unix-style line endings") es la adecuada para trabajar en Windows.
+Salvo que te indiquen otra cosa, en el instalador de Git for Windows puedes dejar las opciones por defecto.
 
 > TortoiseSVN y TortoiseGit pueden convivir sin problema. Cada carpeta mostrará los iconos del sistema que la gestione.
 
