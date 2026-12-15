@@ -51,9 +51,7 @@ En Git una rama es **solo una etiqueta que apunta a un commit**. Crearla cuesta 
 
 Por eso en Git se crean ramas para **todo**, incluso para cambios de una tarde. Lo verás en el [capítulo 5](05-ramas.md).
 
-## Falsos amigos
-
-Algunas palabras existen en los dos sistemas pero **significan otra cosa**:
+## Mismo nombre, distinto significado
 
 | Palabra | En SVN | En Git |
 |---|---|---|

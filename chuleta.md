@@ -42,7 +42,7 @@ Equivalencias rápidas. Para entender el porqué de cada una, consulta la [Guía
 | Marcar un conflicto como resuelto | `svn resolve` / *Resolved…* | `git add archivo` | *Mark as resolved* |
 | Ignorar archivos | `svn:ignore` / *Add to ignore list* | archivo `.gitignore` | *Add to ignore list* |
 
-## Falsos amigos
+## Mismo nombre, distinto significado
 
 | Palabra | En SVN significa | En Git significa |
 |---|---|---|
