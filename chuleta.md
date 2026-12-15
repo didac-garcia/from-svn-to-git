@@ -40,9 +40,7 @@ Equivalencias rápidas. Para entender el porqué de cada una, consulta la [Guía
 | Publicar una rama nueva | (ya está en el servidor) | `git push -u origin x` | *Push…* |
 | Mezclar una rama | `svn merge` | `git merge x` (o un Pull Request) | *Merge…* |
 | Marcar un conflicto como resuelto | `svn resolve` / *Resolved…* | `git add archivo` | *Mark as resolved* |
-| Ver el código de una revisión antigua | `svn update -r 1500` | `git switch --detach hash` | *Switch/Checkout…* → commit |
 | Ignorar archivos | `svn:ignore` / *Add to ignore list* | archivo `.gitignore` | *Add to ignore list* |
-| Bloquear un archivo | `svn lock` | — (Git LFS tiene bloqueos) | — |
 
 ## Falsos amigos
 
