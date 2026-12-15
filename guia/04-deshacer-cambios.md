@@ -35,7 +35,7 @@ Se crea un **commit nuevo** que hace exactamente lo contrario del commit indicad
 - **En TortoiseGit:** **Show log** → botón derecho sobre el commit → **Revert change by this commit**. Después, **Push**.
 - **Comando que verás:** `git revert <hash>`
 
-> Si la IA propone `git reset --hard` para "deshacer", para: **borra sin preguntar** todo lo que no esté en un commit. Ver el [capítulo 10](10-ia-y-git.md).
+> Si la IA propone `git reset --hard` para "deshacer", para: **borra sin preguntar** todo lo que no esté en un commit.
 
 ---
 

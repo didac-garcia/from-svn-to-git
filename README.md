@@ -22,7 +22,6 @@ La Guía se centra en los **conceptos**: qué cambia respecto a SVN y por qué. 
 7. [Trabajar en GitHub: GitHub Flow](guia/07-github-flow.md)
 8. [Ignorar archivos: `.gitignore`](guia/08-gitignore.md)
 9. [Lo que en SVN existía y en Git no (o es distinto)](guia/09-diferencias-sin-equivalente.md)
-10. [Usar la IA con Git sin romper nada](guia/10-ia-y-git.md)
 
 ## Chuleta
 
