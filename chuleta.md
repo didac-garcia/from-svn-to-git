@@ -33,7 +33,6 @@ Equivalencias rápidas. Para entender el porqué de cada una, consulta la [Guía
 | Descartar cambios locales | `svn revert` / *Revert…* | `git restore archivo` | *Revert…* |
 | Deshacer un commit ya publicado | `svn merge -c -1500` | `git revert hash` | *Show log → Revert change by this commit* |
 | Ver el historial | `svn log` / *Show log* | `git log --oneline` | *Show log* |
-| Ver quién cambió cada línea | `svn blame` | `git blame archivo` | *Blame* |
 | Borrar un archivo | `svn delete` | `git rm` | *Delete* |
 | Mover o renombrar | `svn move` | `git mv` | *Rename…* |
 | Crear una rama | `svn copy trunk branches/x` | `git switch -c x` | *Create Branch…* |
@@ -43,7 +42,6 @@ Equivalencias rápidas. Para entender el porqué de cada una, consulta la [Guía
 | Marcar un conflicto como resuelto | `svn resolve` / *Resolved…* | `git add archivo` | *Mark as resolved* |
 | Ver el código de una revisión antigua | `svn update -r 1500` | `git switch --detach hash` | *Switch/Checkout…* → commit |
 | Ignorar archivos | `svn:ignore` / *Add to ignore list* | archivo `.gitignore` | *Add to ignore list* |
-| Limpiar una copia bloqueada | `svn cleanup` | — (no suele hacer falta) | — |
 | Bloquear un archivo | `svn lock` | — (Git LFS tiene bloqueos) | — |
 
 ## Falsos amigos

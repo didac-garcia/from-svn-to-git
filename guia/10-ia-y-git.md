@@ -1,24 +1,36 @@
 # 10. Usar la IA con Git sin romper nada
 
-Una IA es una ayuda excelente para Git: te explica mensajes de error, te encuentra el comando exacto para lo que quieres y te guía en situaciones raras. Pero a veces propone soluciones **destructivas** sin avisar. Este capítulo va de aprovecharla con red de seguridad.
+La IA es una ayuda excelente con Git, pero a veces propone, o directamente ejecuta, soluciones **destructivas** sin avisar. Este capítulo va de aprovecharla con red de seguridad, la uses de cualquiera de estas dos formas:
 
-## Cómo pedir ayuda
+- **Un chat al que preguntas**, y luego haces tú lo que te dice (normalmente desde TortoiseGit).
+- **Un agente que ejecuta Git por ti** (hace commits, cambia de rama, sube cambios…) y te pide permiso para cada comando.
+
+En los dos casos tu papel es el mismo: **entender qué va a pasar antes de que pase**. Para eso sirven los conceptos de esta Guía.
+
+## Si usas un agente que ejecuta Git
+
+- **Lee cada comando antes de aprobarlo.** No hace falta saber escribirlo; sí saber qué hace. Si no lo reconoces, pídele que te lo explique antes de aceptarlo.
+- **No le des permiso permanente** para comandos que publican o borran (`git push`, y cualquiera de la tabla de abajo). Que te pregunte cada vez.
+- **Revisa el diff antes de cada commit** (con **Diff** en TortoiseGit, o en la propia herramienta). Eres el responsable de lo que se sube, aunque lo haya escrito la IA.
+- **Que trabaje siempre en una rama**, nunca directamente en `main` (ver el [capítulo 7](07-github-flow.md)).
+
+## Si usas un chat
 
 Dale **contexto real**, no una descripción vaga:
 
 - Qué querías hacer y qué has hecho.
-- La salida de `git status` (y, si viene al caso, de `git log --oneline -5`).
 - El mensaje de error **completo**, copiado tal cual.
+- Si te lo pide, la salida de `git status`.
 
-Y pídele que **explique cada comando antes de que lo ejecutes**. Por ejemplo:
+Pídele que te dé los pasos **en TortoiseGit** si es lo que usas, y que te explique cada uno. Por ejemplo:
 
-> "Estoy en la rama `corrige-iva`, hice `git pull origin main` y tengo este error: [pega el error]. Esta es la salida de `git status`: [pégala]. ¿Qué ha pasado y cómo lo resuelvo sin perder mis cambios? Explícame qué hace cada comando."
+> "Estoy en la rama `corrige-iva`, hice Pull de `main` y tengo este error: [pega el error]. ¿Qué ha pasado y cómo lo resuelvo desde TortoiseGit sin perder mis cambios?"
 
 Lo de **"sin perder mis cambios"** importa: si no lo dices, la solución más corta a menudo es borrarlos.
 
 ## Comandos que hay que leer dos veces
 
-Si la IA (o cualquier página de internet) te propone uno de estos, **para y entiende qué va a pasar** antes de ejecutarlo:
+Si la IA propone o va a ejecutar uno de estos, **para y entiende qué va a pasar**:
 
 | Comando | Qué puede destruir |
 |---|---|
@@ -29,24 +41,17 @@ Si la IA (o cualquier página de internet) te propone uno de estos, **para y ent
 | `git branch -D` | Borra una rama aunque tenga commits que no están en ninguna otra |
 | `git rebase` sobre una rama compartida | Reescribe historial que otros ya tienen |
 
-**Nunca** hagas `push --force` sobre `main`.
+**Nunca** aceptes un `push --force` sobre `main`.
 
-## Antes de ejecutar algo que no entiendes del todo
+## Antes de algo arriesgado
 
-1. **Mira dónde estás**: `git status`.
-2. **Haz commit** (aunque sea provisional) de lo que no quieras perder. Lo que está en un commit se puede recuperar casi siempre; lo que no, no.
-3. **Crea una rama de respaldo**, que no cuesta nada:
-
-   ```bash
-   git branch respaldo-antes-de-arreglar
-   ```
-
-4. Ejecuta los comandos **de uno en uno** y mira el resultado de cada uno.
-5. Si algo sale mal, recuerda [`git reflog`](04-deshacer-cambios.md#red-de-seguridad-git-reflog).
+1. **Haz commit** (aunque sea provisional) de lo que no quieras perder. Lo que está en un commit se puede recuperar casi siempre; lo que no, no.
+2. **Pide a la IA que cree una rama de respaldo** antes de empezar (o créala con **Create Branch…**, sin cambiarte a ella). No cuesta nada.
+3. **Un paso cada vez**: que la IA ejecute los comandos de uno en uno y comprueba el resultado de cada uno.
 
 ## Qué no pegar en una IA
 
-Revisa lo que copias antes de pegarlo: nada de contraseñas, tokens, cadenas de conexión ni datos de clientes. Si el error incluye una URL o un archivo de configuración, revisa que no lleve credenciales.
+Revisa lo que compartes: nada de contraseñas, tokens, cadenas de conexión ni datos de clientes. Si el error incluye una URL o un archivo de configuración, revisa que no lleve credenciales.
 
 ---
 

@@ -18,40 +18,20 @@ gitGraph
 ```
 
 1. **Actualiza `main` y crea una rama** para tu tarea.
-
-   ```bash
-   git switch main
-   git pull
-   git switch -c corrige-iva
-   ```
-
 2. **Trabaja y haz commits** en tu rama, tantos como quieras.
-
-3. **Sube la rama** a GitHub.
-
-   ```bash
-   git push -u origin corrige-iva
-   ```
-
+3. **Sube la rama** a GitHub (**Push**).
 4. **Abre un Pull Request (PR)** en GitHub. Tras el push, la web del repositorio muestra un botón **Compare & pull request**. Escribe un título claro y una descripción: qué cambia, por qué y cómo probarlo.
-
-5. **Revisión.** Un compañero revisa el código en la web, comenta líneas concretas y aprueba o pide cambios. Si hay que corregir algo, haces nuevos commits en la misma rama y `git push`: el PR se actualiza solo.
-
+5. **Revisión.** Un compañero revisa el código en la web, comenta líneas concretas y aprueba o pide cambios. Si hay que corregir algo, haces nuevos commits en la misma rama y Push: el PR se actualiza solo.
 6. **Merge.** Cuando el PR está aprobado, se pulsa **Merge pull request** en GitHub. Los cambios entran en `main`.
+7. **Limpieza.** Borra la rama en GitHub (botón *Delete branch* del PR), vuelve a `main` en tu equipo y haz Pull.
 
-7. **Limpieza.** Borra la rama en GitHub (botón *Delete branch* del PR) y en tu equipo:
-
-   ```bash
-   git switch main
-   git pull
-   git branch -d corrige-iva
-   ```
+Si trabajas con un agente de IA, es habitual que haga él los pasos 1 a 4. Los pasos 5 y 6 son **siempre de personas**.
 
 ## ¿Qué es exactamente un Pull Request?
 
 Es una **petición para mezclar tu rama en `main`**, acompañada de un espacio de conversación: el diff de todos los cambios, comentarios línea a línea, aprobaciones y, si el proyecto lo tiene configurado, comprobaciones automáticas (compilación, tests).
 
-No existe nada parecido en SVN. Es la principal mejora en el día a día: **todo cambio lo ve al menos otra persona antes de llegar a `main`**.
+No existe nada parecido en SVN. Es la principal mejora en el día a día: **todo cambio lo ve al menos otra persona antes de llegar a `main`**. Con código escrito en gran parte por IA, esa revisión es todavía más importante.
 
 ## Revisar el PR de un compañero
 
@@ -60,16 +40,9 @@ En la pestaña **Files changed** del PR:
 - Haz clic en el `+` junto a una línea para comentarla.
 - Al terminar, pulsa **Review changes** y elige **Comment**, **Approve** o **Request changes**.
 
-Si quieres probarlo en tu equipo:
-
-```bash
-git fetch
-git switch corrige-iva     # Git crea la rama local a partir de la de GitHub
-```
-
 ## Protección de `main`
 
-Para que la regla de oro se cumpla, en GitHub se puede **proteger** la rama `main` (*Settings → Branches*): impedir pushes directos y exigir al menos una aprobación antes del merge. Si intentas hacer `git push` a `main` y te lo rechaza, es por esto: crea una rama y abre un PR.
+Para que la regla de oro se cumpla, en GitHub se puede **proteger** la rama `main` (*Settings → Branches*): impedir pushes directos y exigir al menos una aprobación antes del merge. Si un push a `main` es rechazado, es por esto: crea una rama y abre un PR.
 
 ---
 

@@ -21,55 +21,28 @@ gitGraph
 
 `main` sigue avanzando (E) mientras trabajas en tu rama (C, D). Al terminar, se mezcla con un merge.
 
+## Cambiar de rama no cambia de carpeta
+
+Al cambiar de rama, **Git reescribe los archivos de tu carpeta en el sitio**. No hay una carpeta por rama como en SVN: la misma carpeta pasa a mostrar el código de la otra rama.
+
+Si tienes cambios sin commit que chocan con la otra rama, Git no te dejará cambiar: haz commit antes o descártalos.
+
 ## Lo esencial
 
-```bash
-git branch                       # ver las ramas locales (la actual con *)
-git branch -a                    # ver también las ramas de GitHub
-git switch -c corrige-iva        # crear una rama nueva y cambiarse a ella
-git switch main                  # cambiar a otra rama existente
-git branch -d corrige-iva        # borrar una rama local ya mezclada
-```
+| Acción | En TortoiseGit | Comando que verás |
+|---|---|---|
+| Crear una rama y pasarte a ella | **Create Branch…** (marca *Switch to new branch*) | `git switch -c nombre` |
+| Cambiar a otra rama | **Switch/Checkout…** | `git switch nombre` |
+| Subir una rama nueva a GitHub | **Push…** | `git push -u origin nombre` |
+| Traerte lo último de `main` a tu rama | **Pull…** eligiendo la rama `main` remota | `git pull origin main` |
 
-> TortoiseGit: botón derecho → TortoiseGit → **Create Branch…** (marca *Switch to new branch*) y **Switch/Checkout…** para cambiar.
+La primera vez que subes una rama, Git la vincula con la de GitHub. A partir de ahí, Push y Pull ya saben adónde ir.
 
-Al cambiar de rama, **Git cambia los archivos de tu carpeta en el sitio**. No hay una carpeta por rama como en SVN. Si tienes cambios sin commit que entran en conflicto con la otra rama, Git no te dejará cambiar: haz commit antes o descártalos.
-
-## Subir una rama a GitHub
-
-La primera vez que subes una rama nueva hay que decirle a Git con qué rama de `origin` se corresponde:
-
-```bash
-git push -u origin corrige-iva
-```
-
-A partir de ahí basta con `git push` y `git pull`.
-
-> TortoiseGit: el diálogo **Push…** lo hace solo. Asegúrate de que la rama remota tiene el mismo nombre.
+Si tu rama dura varios días, conviene traerte de vez en cuando lo último de `main`, para que el merge final sea fácil.
 
 ## Mezclar una rama (merge)
 
-Para llevar los cambios de `corrige-iva` a `main`:
-
-```bash
-git switch main
-git pull                  # asegúrate de tener main al día
-git merge corrige-iva
-git push
-```
-
-> TortoiseGit: estando en `main`, botón derecho → TortoiseGit → **Merge…** y elige la rama.
-
-En la práctica, con GitHub **casi nunca harás este merge a mano**: se hace desde un *Pull Request* en la web. Lo verás en el [capítulo 7](07-github-flow.md).
-
-## Traerte lo último de `main` a tu rama
-
-Si tu rama dura varios días y `main` ha avanzado, conviene ir trayéndote esos cambios para que el merge final sea fácil:
-
-```bash
-git switch corrige-iva
-git pull origin main      # trae main de GitHub y lo mezcla en tu rama
-```
+Con GitHub **casi nunca harás el merge tú**: se hace desde un *Pull Request* en la web. Lo verás en el [capítulo 7](07-github-flow.md).
 
 ## Nombres de rama
 

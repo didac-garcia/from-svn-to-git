@@ -9,7 +9,7 @@ No es un curso de Git desde cero: parte de lo que ya sabes de SVN y se centra en
 - **Si tienes tiempo**, lee la Guía en orden. Cada capítulo es corto.
 - **Si solo quieres saber "¿cómo hacía X en SVN?"**, ve directo a la [Chuleta](chuleta.md).
 
-Los ejemplos usan la línea de comandos para que se vea qué ocurre de verdad, y para el día a día se indica la opción equivalente en **TortoiseGit**. Los comandos `git` funcionan igual en Git Bash, PowerShell o cmd.
+La Guía se centra en los **conceptos**: qué cambia respecto a SVN y por qué. Para el día a día se indica la opción de **TortoiseGit**. Los comandos `git` aparecen solo para que los **reconozcas** cuando una IA los proponga o los ejecute por ti; no hace falta memorizarlos.
 
 ## Guía
 

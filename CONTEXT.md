@@ -7,7 +7,7 @@ Recursos para que los desarrolladores que hoy trabajan con SVN aprendan Git y su
 ### Audiencia
 
 **Alumno**:
-Desarrollador que hoy trabaja con SVN (normalmente desde TortoiseSVN, programando en Delphi) y va a aprender Git con estos recursos.
+Desarrollador que hoy trabaja con SVN (normalmente desde TortoiseSVN, programando en Delphi), que programará apoyándose sobre todo en IA y apenas usará el terminal, y va a aprender Git con estos recursos.
 _Avoid_: usuario, lector, aprendiz, QA, tester
 
 ### Contenido
