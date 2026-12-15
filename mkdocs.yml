@@ -1,0 +1,64 @@
+# Web generada a partir del Markdown del repositorio, que sigue siendo el original.
+# MkDocs no admite que los .md estén junto a este archivo, así que antes de generar
+# se copian a _web/ (lo hace la Action; en local, ver .github/workflows/web.yml).
+site_name: From SVN to Git
+site_description: Guía para pasar de SVN a Git y GitHub
+site_url: https://didac-garcia.github.io/from-svn-to-git/
+repo_url: https://github.com/didac-garcia/from-svn-to-git
+edit_uri: ""
+docs_dir: _web
+
+theme:
+  name: material
+  language: es
+  features:
+    - navigation.footer
+    - navigation.sections
+    - search.highlight
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Cambiar a modo oscuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Cambiar a modo claro
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      # Anclas con acentos, igual que en GitHub (p. ej. #guía).
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+  - pymdownx.superfences:
+      # Diagramas ```mermaid, como los dibuja GitHub.
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+hooks:
+  - web_hooks.py
+
+plugins:
+  - search:
+      lang: es
+
+nav:
+  - Inicio: README.md
+  - Guía:
+      - 1. Por qué Git es distinto: guia/01-por-que-git-es-distinto.md
+      - 2. Instalación y configuración: guia/02-instalacion-y-configuracion.md
+      - 3. El ciclo básico: guia/03-ciclo-basico.md
+      - 4. Deshacer cambios: guia/04-deshacer-cambios.md
+      - 5. Ramas: guia/05-ramas.md
+      - 6. Conflictos: guia/06-conflictos.md
+      - "7. Trabajar en GitHub: GitHub Flow": guia/07-github-flow.md
+      - "8. Ignorar archivos: .gitignore": guia/08-gitignore.md
+      - 9. Lo que en SVN existía y en Git no: guia/09-diferencias-sin-equivalente.md
+  - Chuleta: chuleta.md

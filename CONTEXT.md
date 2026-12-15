@@ -23,6 +23,10 @@ Recurso explicativo en Markdown, organizado en capítulos que se leen en orden.
 Recurso de consulta rápida que relaciona cada acción de SVN/TortoiseSVN con su equivalente en Git.
 _Avoid_: cheat sheet, tabla de equivalencias
 
+**Web**:
+Forma de consumir los Recursos sin pasar por la interfaz de GitHub. No es un Recurso más: muestra los mismos Recursos.
+_Avoid_: sitio, docs, página
+
 **Plataforma de destino**:
 El servicio donde vivirán los proyectos tras la migración: GitHub.
 _Avoid_: servidor Git, remoto

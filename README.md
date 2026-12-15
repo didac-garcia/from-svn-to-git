@@ -4,7 +4,11 @@ Guía para desarrolladores que hoy trabajan con **SVN** (normalmente desde **Tor
 
 No es un curso de Git desde cero: parte de lo que ya sabes de SVN y se centra en lo que **cambia**, en lo que **se parece pero no es igual** y en cómo será el trabajo del día a día.
 
-## Cómo usar este repositorio
+<!-- solo-github -->
+> 🌐 Se lee más cómodo en la web: <https://didac-garcia.github.io/from-svn-to-git/>
+<!-- /solo-github -->
+
+## Cómo usar esta guía
 
 - **Si tienes tiempo**, lee la Guía en orden. Cada capítulo es corto.
 - **Si solo quieres saber "¿cómo hacía X en SVN?"**, ve directo a la [Chuleta](chuleta.md).
@@ -34,4 +38,4 @@ La Guía se centra en los **conceptos**: qué cambia respecto a SVN y por qué. 
 
 ## Licencia
 
-[MIT](LICENSE)
+[MIT](https://github.com/didac-garcia/from-svn-to-git/blob/main/LICENSE)

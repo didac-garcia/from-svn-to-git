@@ -21,6 +21,8 @@ Ojo: el `.gitignore` solo afecta a archivos que Git **todavía no sigue**. Si un
 
 Git **no versiona carpetas**, solo archivos: una carpeta vacía no existe para Git.
 
+<!-- solo-github -->
 ---
 
 [← Anterior](07-github-flow.md) · [Siguiente: Lo que en SVN existía y en Git no →](09-diferencias-sin-equivalente.md)
+<!-- /solo-github -->

@@ -60,6 +60,8 @@ Por eso en Git se crean ramas para **todo**, incluso para cambios de una tarde. 
 | **update** | Traer cambios del servidor | No existe como comando. Se usa `git pull` |
 | **revert** | Descartar mis cambios locales | Crear un commit nuevo que deshace otro commit anterior. Descartar cambios locales es `git restore`. Ojo: en TortoiseGit, el menú *Revert…* sí descarta cambios locales, como en SVN |
 
+<!-- solo-github -->
 ---
 
 [Siguiente: Instalación y configuración →](02-instalacion-y-configuracion.md)
+<!-- /solo-github -->

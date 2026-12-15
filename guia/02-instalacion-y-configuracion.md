@@ -38,6 +38,8 @@ git config --global pull.rebase false
 
 No necesitas configurar claves a mano. La primera vez que te conectes a GitHub (al clonar o al hacer push), se abrirá el navegador para que inicies sesión. A partir de ahí la sesión queda recordada, tanto para TortoiseGit como para cualquier otra herramienta que use Git.
 
+<!-- solo-github -->
 ---
 
 [← Anterior](01-por-que-git-es-distinto.md) · [Siguiente: El ciclo básico →](03-ciclo-basico.md)
+<!-- /solo-github -->
