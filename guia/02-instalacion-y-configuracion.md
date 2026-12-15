@@ -21,11 +21,16 @@ Usa el **mismo correo que tengas en GitHub**, para que tus commits aparezcan aso
 
 > **Comandos equivalentes**, por si te los propone la IA: `git config --global user.name "…"` y `git config --global user.email "…"`.
 
-## Un ajuste recomendado
+## Ajustes recomendados
 
-Para que, al hacer Pull con cambios tuyos y del servidor a la vez, Git los mezcle sin mostrar un error que confunde mucho al principio, ejecuta una vez (o pídeselo a la IA):
+Ejecuta esto una vez (o pídeselo a la IA):
 
 ```bash
+# La rama principal de los repos nuevos se llamará "main"
+git config --global init.defaultBranch main
+
+# Al hacer Pull con cambios tuyos y del servidor a la vez, mezclarlos con un merge
+# (evita un error que confunde mucho al principio)
 git config --global pull.rebase false
 ```
 
