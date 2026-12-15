@@ -15,7 +15,17 @@ CONFLICT (content): Merge conflict in Facturas.pas
 Automatic merge failed; fix conflicts and then commit the result.
 ```
 
-## Resolverlo con TortoiseGit
+## Resolverlo con un agente de IA
+
+Lo más directo es pedírselo al agente de IA, por ejemplo:
+
+> *Tengo un conflicto al traerme `main`. Resuélvelo conservando los cambios de los dos lados, dime qué has hecho en cada archivo y haz el commit.*
+
+Que te explique qué ha conservado de cada lado sirve para que **sepas cómo ha quedado el cambio de tu compañero**. Esa explicación también es útil para quien revise después el Pull Request (lo verás en el [capítulo 7](07-github-flow.md)).
+
+Si el resultado no te convence, mientras no haya hecho el commit puedes pedirle que **aborte el merge** y volverás a como estabas. El comando que usará es `git merge --abort`.
+
+## Si prefieres hacerlo a mano: TortoiseGit
 
 1. Los archivos en conflicto aparecen con un icono de advertencia.
 2. Botón derecho sobre el archivo → TortoiseGit → **Edit conflicts**. Se abre TortoiseGitMerge, prácticamente igual que TortoiseMerge de SVN.
@@ -23,12 +33,6 @@ Automatic merge failed; fix conflicts and then commit the result.
 4. Cuando no queden conflictos, haz **commit** (TortoiseGit ya trae un mensaje preparado) y después **Push**.
 
 Si te lías, mientras no hayas hecho ese commit puedes volver a como estabas: botón derecho → TortoiseGit → **Abort Merge**.
-
-## Si el conflicto lo resuelve la IA
-
-La IA puede resolver conflictos, pero **revisa el resultado** antes de dar el commit por bueno: es fácil que se quede con una versión y descarte cambios de un compañero sin avisar. Comprueba con **Diff** que no han quedado marcas `<<<<<<<` y que el código tiene sentido.
-
-Y no dejes que reformatee archivos enteros si no hace falta: cada línea reformateada es un posible conflicto para un compañero.
 
 <!-- solo-github -->
 ---

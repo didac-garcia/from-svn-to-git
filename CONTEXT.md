@@ -10,6 +10,10 @@ Recursos para que los desarrolladores que hoy trabajan con SVN aprendan Git y su
 Desarrollador con experiencia (a menudo muchos años) que hoy trabaja con SVN (normalmente desde TortoiseSVN, programando en Delphi). Es nuevo en Git, no en programar ni en trabajar en equipo. Programará apoyándose sobre todo en IA y apenas usará el terminal, y va a aprender Git con estos recursos.
 _Avoid_: usuario, lector, aprendiz, QA, tester
 
+**Agente de IA**:
+Herramienta de IA que trabaja directamente sobre la carpeta de trabajo del Alumno y ejecuta Git ella misma. Es la vía principal del Alumno para el día a día con Git; TortoiseGit queda como alternativa manual. Tras la primera mención en cada capítulo valen las formas cortas «la IA» o «el agente».
+_Avoid_: chat, asistente, nombres de producto concretos
+
 ### Contenido
 
 **Recurso**:
