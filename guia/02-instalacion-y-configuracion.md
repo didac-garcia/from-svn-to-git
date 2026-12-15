@@ -19,11 +19,11 @@ En TortoiseGit: botón derecho → TortoiseGit → **Settings → Git**, y relle
 
 Usa el **mismo correo que tengas en GitHub**, para que tus commits aparezcan asociados a tu cuenta.
 
-> **Comandos equivalentes**, por si te los propone la IA: `git config --global user.name "…"` y `git config --global user.email "…"`.
+> **Comandos equivalentes**, por si se lo pides al agente de IA: `git config --global user.name "…"` y `git config --global user.email "…"`.
 
 ## Ajustes recomendados
 
-Ejecuta esto una vez (o pídeselo a la IA):
+Pídeselo una vez al agente, o ejecútalo tú:
 
 ```bash
 # La rama principal de los repos nuevos se llamará "main"

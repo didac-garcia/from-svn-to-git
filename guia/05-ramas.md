@@ -29,12 +29,14 @@ Si tienes cambios sin commit que chocan con la otra rama, Git no te dejará camb
 
 ## Lo esencial
 
-| Acción | En TortoiseGit | Comando que verás |
+Todo esto se lo pides al agente de IA tal cual: *«crea una rama para corregir el IVA»*, *«tráete lo último de main»*. La tabla te dice qué comando usará y, si prefieres hacerlo a mano, dónde está en TortoiseGit.
+
+| Acción | Comando que verás | A mano en TortoiseGit |
 |---|---|---|
-| Crear una rama y pasarte a ella | **Create Branch…** (marca *Switch to new branch*) | `git switch -c nombre` |
-| Cambiar a otra rama | **Switch/Checkout…** | `git switch nombre` |
-| Subir una rama nueva a GitHub | **Push…** | `git push -u origin nombre` |
-| Traerte lo último de `main` a tu rama | **Pull…** eligiendo la rama `main` remota | `git pull origin main` |
+| Crear una rama y pasarte a ella | `git switch -c nombre` | **Create Branch…** (marca *Switch to new branch*) |
+| Cambiar a otra rama | `git switch nombre` | **Switch/Checkout…** |
+| Subir una rama nueva a GitHub | `git push -u origin nombre` | **Push…** |
+| Traerte lo último de `main` a tu rama | `git pull origin main` | **Pull…** eligiendo la rama `main` remota |
 
 La primera vez que subes una rama, Git la vincula con la de GitHub. A partir de ahí, Push y Pull ya saben adónde ir.
 
