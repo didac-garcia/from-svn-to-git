@@ -16,12 +16,6 @@ En los dos casos tu papel es el mismo: **entender qué va a pasar antes de que p
 
 ## Si usas un chat
 
-Dale **contexto real**, no una descripción vaga:
-
-- Qué querías hacer y qué has hecho.
-- El mensaje de error **completo**, copiado tal cual.
-- Si te lo pide, la salida de `git status`.
-
 Pídele que te dé los pasos **en TortoiseGit** si es lo que usas, y que te explique cada uno. Por ejemplo:
 
 > "Estoy en la rama `corrige-iva`, hice Pull de `main` y tengo este error: [pega el error]. ¿Qué ha pasado y cómo lo resuelvo desde TortoiseGit sin perder mis cambios?"
@@ -42,16 +36,6 @@ Si la IA propone o va a ejecutar uno de estos, **para y entiende qué va a pasar
 | `git rebase` sobre una rama compartida | Reescribe historial que otros ya tienen |
 
 **Nunca** aceptes un `push --force` sobre `main`.
-
-## Antes de algo arriesgado
-
-1. **Haz commit** (aunque sea provisional) de lo que no quieras perder. Lo que está en un commit se puede recuperar casi siempre; lo que no, no.
-2. **Pide a la IA que cree una rama de respaldo** antes de empezar (o créala con **Create Branch…**, sin cambiarte a ella). No cuesta nada.
-3. **Un paso cada vez**: que la IA ejecute los comandos de uno en uno y comprueba el resultado de cada uno.
-
-## Qué no pegar en una IA
-
-Revisa lo que compartes: nada de contraseñas, tokens, cadenas de conexión ni datos de clientes. Si el error incluye una URL o un archivo de configuración, revisa que no lleve credenciales.
 
 ---
 

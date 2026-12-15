@@ -44,10 +44,6 @@ Si tu rama dura varios días, conviene traerte de vez en cuando lo último de `m
 
 Con GitHub **casi nunca harás el merge tú**: se hace desde un *Pull Request* en la web. Lo verás en el [capítulo 7](07-github-flow.md).
 
-## Nombres de rama
-
-Usa nombres cortos y descriptivos, en minúsculas y con guiones: `corrige-iva`, `informe-ventas-mensual`. Si usáis un gestor de tareas, es útil incluir el identificador: `PROY-123-corrige-iva`.
-
 ---
 
 [← Anterior](04-deshacer-cambios.md) · [Siguiente: Conflictos →](06-conflictos.md)
