@@ -35,7 +35,12 @@ markdown_extensions:
       slugify: !!python/object/apply:pymdownx.slugs.slugify
         kwds:
           case: lower
-  - pymdownx.superfences
+  - pymdownx.superfences:
+      # Diagramas ```mermaid, como los dibuja GitHub.
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
 
 hooks:
   - web_hooks.py
