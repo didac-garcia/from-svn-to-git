@@ -30,6 +30,8 @@ La IA puede resolver conflictos, pero **revisa el resultado** antes de dar el co
 
 Y no dejes que reformatee archivos enteros si no hace falta: cada línea reformateada es un posible conflicto para un compañero.
 
+<!-- solo-github -->
 ---
 
 [← Anterior](05-ramas.md) · [Siguiente: Trabajar en GitHub →](07-github-flow.md)
+<!-- /solo-github -->

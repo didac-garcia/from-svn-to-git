@@ -37,6 +37,8 @@ No existe nada parecido en SVN. Es la principal mejora en el día a día: **todo
 
 Para que la regla de oro se cumpla, en GitHub se puede **proteger** la rama `main` (*Settings → Branches*): impedir pushes directos y exigir al menos una aprobación antes del merge. Si un push a `main` es rechazado, es por esto: crea una rama y abre un PR.
 
+<!-- solo-github -->
 ---
 
 [← Anterior](06-conflictos.md) · [Siguiente: Ignorar archivos →](08-gitignore.md)
+<!-- /solo-github -->

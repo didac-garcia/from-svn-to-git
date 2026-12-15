@@ -37,6 +37,8 @@ Se crea un **commit nuevo** que hace exactamente lo contrario del commit indicad
 
 > Si la IA propone `git reset --hard` para "deshacer", para: **borra sin preguntar** todo lo que no esté en un commit.
 
+<!-- solo-github -->
 ---
 
 [← Anterior](03-ciclo-basico.md) · [Siguiente: Ramas →](05-ramas.md)
+<!-- /solo-github -->

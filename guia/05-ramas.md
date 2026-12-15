@@ -44,6 +44,8 @@ Si tu rama dura varios días, conviene traerte de vez en cuando lo último de `m
 
 Con GitHub **casi nunca harás el merge tú**: se hace desde un *Pull Request* en la web. Lo verás en el [capítulo 7](07-github-flow.md).
 
+<!-- solo-github -->
 ---
 
 [← Anterior](04-deshacer-cambios.md) · [Siguiente: Conflictos →](06-conflictos.md)
+<!-- /solo-github -->

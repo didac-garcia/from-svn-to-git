@@ -50,6 +50,8 @@ Es lo mismo que en SVN cuando te decía *"out of date"* y tenías que hacer upda
 
 En TortoiseGit: botón derecho → TortoiseGit → **Show log**. Es casi idéntico al de TortoiseSVN.
 
+<!-- solo-github -->
 ---
 
 [← Anterior](02-instalacion-y-configuracion.md) · [Siguiente: Deshacer cambios →](04-deshacer-cambios.md)
+<!-- /solo-github -->

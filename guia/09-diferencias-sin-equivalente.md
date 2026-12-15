@@ -34,6 +34,8 @@ No existen en Git. Si algún código dependía de ellas, habrá que sustituirlas
 
 En SVN puedes hacer commit solo de una subcarpeta. En Git el commit es del **repositorio entero**, pero tú eliges qué cambios entran con `git add` (o con las casillas de TortoiseGit). El resultado práctico es el mismo.
 
+<!-- solo-github -->
 ---
 
 [← Anterior](08-gitignore.md) · [Volver al índice](../README.md)
+<!-- /solo-github -->
