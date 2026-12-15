@@ -50,16 +50,6 @@ Es lo mismo que en SVN cuando te decía *"out of date"* y tenías que hacer upda
 
 En TortoiseGit: botón derecho → TortoiseGit → **Show log**. Es casi idéntico al de TortoiseSVN.
 
-Para búsquedas concretas (por archivo, autor, fecha…), pídeselo a la IA describiendo lo que buscas.
-
-## Escribir buenos mensajes de commit
-
-Lo escribas tú o la IA, revisa que el mensaje:
-
-- Tenga una primera línea corta que diga **qué** hace el cambio, en imperativo: *"Corrige…"*, *"Añade…"*, *"Elimina…"*.
-- Explique el **por qué**, si no es evidente, tras una línea en blanco.
-- Corresponda a **un** cambio con sentido. Mejor varios commits pequeños que uno enorme con "cambios varios".
-
 ---
 
 [← Anterior](02-instalacion-y-configuracion.md) · [Siguiente: Deshacer cambios →](04-deshacer-cambios.md)
