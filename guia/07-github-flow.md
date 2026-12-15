@@ -60,13 +60,6 @@ En la pestaña **Files changed** del PR:
 - Haz clic en el `+` junto a una línea para comentarla.
 - Al terminar, pulsa **Review changes** y elige **Comment**, **Approve** o **Request changes**.
 
-Si quieres probarlo en tu equipo:
-
-```bash
-git fetch
-git switch corrige-iva     # Git crea la rama local a partir de la de GitHub
-```
-
 ## Protección de `main`
 
 Para que la regla de oro se cumpla, en GitHub se puede **proteger** la rama `main` (*Settings → Branches*): impedir pushes directos y exigir al menos una aprobación antes del merge. Si intentas hacer `git push` a `main` y te lo rechaza, es por esto: crea una rama y abre un PR.

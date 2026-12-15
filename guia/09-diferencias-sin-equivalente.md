@@ -6,13 +6,6 @@ Algunas costumbres de SVN no tienen un equivalente directo en Git. Aquí van las
 
 No existen. Cada commit se identifica por un hash (`a3f9c21`). Ver el [capítulo 1](01-por-que-git-es-distinto.md#revisiones-frente-a-hashes).
 
-Para volver a ver el código tal como estaba en un commit concreto (el `svn update -r 1500` de SVN):
-
-```bash
-git switch --detach a3f9c21    # mirar el código de ese commit
-git switch main                # volver
-```
-
 ## Descargar solo una subcarpeta
 
 En SVN puedes hacer checkout de `/trunk/Modulo1` sin bajarte el resto. En Git **se clona el repositorio entero**. Por eso los proyectos independientes suelen estar en repositorios distintos, en lugar de ser carpetas de un repositorio gigante.
@@ -36,10 +29,6 @@ Cada versión de un binario se guarda en el historial y **todo el mundo se la de
 ## Palabras clave (`svn:keywords`, `$Id$`, `$Revision$`)
 
 No existen en Git. Si algún código dependía de ellas, habrá que sustituirlas por otra cosa, por ejemplo un número de versión que se genere al compilar.
-
-## `svn cleanup`
-
-No hay equivalente porque normalmente no hace falta. Si una operación se queda a medias, `git status` te dice en qué estado estás y qué puedes hacer (continuar o abortar).
 
 ## Commit de una sola carpeta
 

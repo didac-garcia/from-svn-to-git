@@ -6,8 +6,7 @@ Git tiene varias formas de "deshacer" y **no son intercambiables**. Lo que debes
 flowchart TD
     Q{¿Dónde está<br/>el cambio?}
     Q -- "Solo en mi carpeta<br/>(sin git add)" --> A["git restore archivo"]
-    Q -- "En staging<br/>(hice git add)" --> B["git restore --staged archivo"]
-    Q -- "En un commit<br/>que NO he subido" --> C["git commit --amend<br/>o git reset --soft HEAD~1"]
+    Q -- "En un commit<br/>que NO he subido" --> C["git commit --amend"]
     Q -- "En un commit<br/>que YA he subido" --> D["git revert hash"]
 ```
 
@@ -21,16 +20,6 @@ Vuelve a dejar el archivo como estaba en el último commit. **Los cambios se pie
 
 > TortoiseGit: botón derecho → TortoiseGit → **Revert…**. Ojo, el nombre en TortoiseGit es *Revert*, como en SVN, pero equivale a `git restore`, no a `git revert`.
 
-## Sacar un archivo del staging (después de `git add`)
-
-```bash
-git restore --staged Unidad1.pas
-```
-
-El archivo sale de la "lista de la compra" del próximo commit, pero **tus cambios se mantienen** en la carpeta.
-
-> TortoiseGit: en el diálogo de commit, basta con desmarcar la casilla.
-
 ## Corregir el último commit (todavía sin push)
 
 ¿Te has dejado un archivo o el mensaje tiene una errata?
@@ -41,12 +30,6 @@ git commit --amend -m "Mensaje corregido"
 ```
 
 > TortoiseGit: en el diálogo de commit, marca **Amend Last Commit**.
-
-¿Prefieres deshacer el commit pero conservar los cambios para rehacerlo?
-
-```bash
-git reset --soft HEAD~1
-```
 
 **Solo si no has hecho push.** Si ya lo subiste, otros pueden tener ese commit y reescribirlo les causará problemas.
 
@@ -61,19 +44,7 @@ Crea un **commit nuevo** que hace exactamente lo contrario del commit indicado. 
 
 > TortoiseGit: **Show log** → botón derecho sobre el commit → **Revert change by this commit**.
 
-## `git reset --hard`: el comando peligroso
-
-Verás `git reset --hard` en muchas respuestas de internet y de la IA. **Borra sin preguntar** todos los cambios que no estén en un commit. No lo uses salvo que sepas exactamente qué vas a perder.
-
-## Red de seguridad: `git reflog`
-
-Si has hecho un commit, aunque luego lo "pierdas" (un reset, cambiar de rama…), Git lo guarda un tiempo:
-
-```bash
-git reflog
-```
-
-Muestra todo lo que ha apuntado `HEAD` últimamente, con sus hashes. Si encuentras el commit perdido, puedes volver a él o crear una rama a partir de él. Lo que **nunca** llegó a estar en un commit no aparece aquí.
+> En internet y en las respuestas de la IA verás a menudo `git reset --hard`. **Borra sin preguntar** todo lo que no esté en un commit. Ver el [capítulo 10](10-ia-y-git.md).
 
 ---
 

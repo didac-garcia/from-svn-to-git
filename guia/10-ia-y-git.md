@@ -42,7 +42,6 @@ Si la IA (o cualquier página de internet) te propone uno de estos, **para y ent
    ```
 
 4. Ejecuta los comandos **de uno en uno** y mira el resultado de cada uno.
-5. Si algo sale mal, recuerda [`git reflog`](04-deshacer-cambios.md#red-de-seguridad-git-reflog).
 
 ## Qué no pegar en una IA
 

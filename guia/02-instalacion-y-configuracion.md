@@ -7,13 +7,6 @@ Necesitas dos programas, **en este orden**:
 1. **Git for Windows**: <https://git-scm.com/download/win>. Es Git en sí. Incluye la consola *Git Bash* y el gestor de credenciales.
 2. **TortoiseGit**: <https://tortoisegit.org/download/>. Es el equivalente de TortoiseSVN: menús con el botón derecho en el Explorador de Windows. Usa por debajo el Git instalado en el paso 1.
 
-Si usas `winget`:
-
-```powershell
-winget install --id Git.Git -e
-winget install --id TortoiseGit.TortoiseGit -e
-```
-
 Salvo que te indiquen otra cosa, en el instalador de Git for Windows puedes dejar las opciones por defecto.
 
 > TortoiseSVN y TortoiseGit pueden convivir sin problema. Cada carpeta mostrará los iconos del sistema que la gestione.
@@ -29,21 +22,12 @@ git config --global user.email "tu-correo@empresa.com"
 
 Usa el **mismo correo que tengas en GitHub**, para que tus commits aparezcan asociados a tu cuenta.
 
-## Ajustes recomendados
+## Ajuste recomendado
 
 ```bash
-# La rama principal de los repos nuevos se llamará "main"
-git config --global init.defaultBranch main
-
 # Al hacer pull, si hay cambios tuyos y del servidor, mezclarlos con un merge
 # (evita un aviso de Git que confunde mucho al principio)
 git config --global pull.rebase false
-```
-
-Para ver tu configuración:
-
-```bash
-git config --global --list
 ```
 
 En TortoiseGit todo esto está en *botón derecho → TortoiseGit → Settings → Git*.
@@ -51,16 +35,6 @@ En TortoiseGit todo esto está en *botón derecho → TortoiseGit → Settings �
 ## Autenticarte en GitHub
 
 No necesitas configurar claves a mano. La primera vez que hagas `push` o `clone` de un repo privado, el **Git Credential Manager** (incluido en Git for Windows) abrirá el navegador para que inicies sesión en GitHub. A partir de ahí recuerda la sesión, y TortoiseGit usa la misma.
-
-Si tu cuenta de GitHub tiene la verificación en dos pasos activada (debería), funciona igual: la validación se hace en el navegador.
-
-## Comprobar que todo funciona
-
-```bash
-git --version
-```
-
-Y en el Explorador, al hacer botón derecho sobre una carpeta, debería aparecer **Git Clone…** y el submenú **TortoiseGit**.
 
 ---
 

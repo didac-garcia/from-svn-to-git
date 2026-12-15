@@ -25,7 +25,6 @@ gitGraph
 
 ```bash
 git branch                       # ver las ramas locales (la actual con *)
-git branch -a                    # ver también las ramas de GitHub
 git switch -c corrige-iva        # crear una rama nueva y cambiarse a ella
 git switch main                  # cambiar a otra rama existente
 git branch -d corrige-iva        # borrar una rama local ya mezclada
@@ -49,18 +48,7 @@ A partir de ahí basta con `git push` y `git pull`.
 
 ## Mezclar una rama (merge)
 
-Para llevar los cambios de `corrige-iva` a `main`:
-
-```bash
-git switch main
-git pull                  # asegúrate de tener main al día
-git merge corrige-iva
-git push
-```
-
-> TortoiseGit: estando en `main`, botón derecho → TortoiseGit → **Merge…** y elige la rama.
-
-En la práctica, con GitHub **casi nunca harás este merge a mano**: se hace desde un *Pull Request* en la web. Lo verás en el [capítulo 7](07-github-flow.md).
+Llevar los cambios de `corrige-iva` a `main` se puede hacer en local con `git merge`, pero con GitHub **casi nunca lo harás a mano**: se hace desde un *Pull Request* en la web. Lo verás en el [capítulo 7](07-github-flow.md).
 
 ## Traerte lo último de `main` a tu rama
 

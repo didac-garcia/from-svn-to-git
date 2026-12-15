@@ -91,14 +91,11 @@ Es lo mismo que en SVN cuando te decía *"out of date"* y tenías que hacer upda
 
 ```bash
 git log --oneline          # un commit por línea: hash + mensaje
-git log --oneline -10      # solo los 10 últimos
-git log -- Unidad1.pas     # solo los que tocan ese archivo
-git show a3f9c21           # qué cambió en un commit concreto
 ```
 
 > TortoiseGit: botón derecho → TortoiseGit → **Show log**. Es casi idéntico al de TortoiseSVN.
 
-Para todo lo demás (buscar quién cambió una línea, filtrar por autor o fecha…), pregúntale a la IA describiendo lo que buscas. Ver el [capítulo 10](10-ia-y-git.md).
+Para búsquedas más concretas (por archivo, autor, fecha…), pregúntale a la IA describiendo lo que buscas. Ver el [capítulo 10](10-ia-y-git.md).
 
 ## Escribir buenos mensajes de commit
 
