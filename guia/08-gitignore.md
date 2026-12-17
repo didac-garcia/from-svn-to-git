@@ -22,7 +22,9 @@ __recovery/
 *.~*
 ```
 
-GitHub mantiene una plantilla más completa: [Delphi.gitignore](https://github.com/github/gitignore/blob/main/Delphi.gitignore). Conviene tener el `.gitignore` listo **antes del primer commit**: como verás más abajo, sacar después un archivo que ya se ha versionado no es tan sencillo.
+Si tu proyecto es en Delphi, GitHub mantiene una plantilla más completa: [Delphi.gitignore](https://github.com/github/gitignore/blob/main/Delphi.gitignore). En el [mismo repositorio](https://github.com/github/gitignore) hay plantillas parecidas para otros lenguajes y entornos.
+
+Conviene tener el `.gitignore` listo **antes del primer commit**: como verás más abajo, sacar después un archivo que ya se ha versionado no es tan sencillo.
 
 El `.gitignore` **se versiona como cualquier otro archivo**: haces commit y todo el equipo ignora lo mismo. En SVN, `svn:ignore` también se versionaba, pero por carpeta y escondido en propiedades.
 
