@@ -1,6 +1,6 @@
 # 9. Lo que en SVN existía y en Git no (o es distinto)
 
-Algunas costumbres de SVN no tienen un equivalente directo en Git. Aquí van las más comunes, de forma breve: si en tu proyecto te topas con alguna, pregunta antes de improvisar.
+Algunas costumbres de SVN no tienen un equivalente directo en Git. Aquí van las más comunes, de forma breve: si en tu proyecto te topas con alguna, coméntalo con tu equipo antes de improvisar.
 
 ## Números de revisión
 
