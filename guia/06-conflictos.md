@@ -19,11 +19,13 @@ Automatic merge failed; fix conflicts and then commit the result.
 
 Lo más directo es pedírselo al agente de IA, por ejemplo:
 
-> *Tengo un conflicto al traerme `main`. Resuélvelo conservando los cambios de los dos lados, dime qué has hecho en cada archivo y haz el commit.*
+> *Tengo un conflicto al traerme `main`. Combina los cambios de los dos lados con sentido y, si no está claro qué debe quedar, pregúntame. Comprueba que compila, explícame qué has hecho en cada archivo y no hagas el commit hasta que lo revise.*
+
+Un conflicto aparece precisamente porque los dos cambios tocan lo mismo, así que juntarlos sin más no siempre tiene sentido: puede dejar código que no compila o lógica duplicada. Por eso se le pide criterio y que pregunte en caso de duda.
 
 Que te explique qué ha conservado de cada lado sirve para que **sepas cómo ha quedado el cambio de tu compañero**. Esa explicación también es útil para quien revise después el Pull Request (lo verás en el [capítulo 7](07-github-flow.md)).
 
-Si el resultado no te convence, mientras no haya hecho el commit puedes pedirle que **aborte el merge** y volverás a como estabas. El comando que usará es `git merge --abort`.
+Si el resultado te convence, pídele que haga el commit. Si no, mientras no lo haya hecho puedes pedirle que **aborte el merge** y volverás a como estabas. El comando que usará es `git merge --abort`.
 
 ## Si prefieres hacerlo a mano: TortoiseGit
 
