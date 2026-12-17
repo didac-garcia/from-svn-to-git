@@ -34,6 +34,10 @@ No existen en Git. Si algún código dependía de ellas, habrá que sustituirlas
 
 En SVN puedes hacer commit solo de una subcarpeta. En Git el commit es del **repositorio entero**, pero tú eliges qué cambios entran con `git add` (o con las casillas de TortoiseGit). El resultado práctico es el mismo.
 
+## Archivos modificados sin haberlos tocado
+
+Puede que veas un archivo entero (a menudo un `.pas` o un `.dfm`) marcado como modificado sin que nadie haya cambiado su contenido. Lo más probable es que haya cambiado la **codificación** del archivo (por ejemplo, de ANSI a UTF-8) o los **saltos de línea** (CRLF frente a LF). No hagas commit de ese cambio: coméntalo con tu equipo.
+
 <!-- solo-github -->
 ---
 
