@@ -27,6 +27,7 @@ Con un agente de IA basta con pedirle lo de la columna *Quiero…*. Las demás c
 |---|---|---|---|
 | Descargar un proyecto | `svn checkout <url>` / *SVN Checkout…* | `git clone <url>` | *Git Clone…* |
 | Traer cambios del servidor | `svn update` / *SVN Update* | `git pull` | *Pull…* |
+| Ver qué hay nuevo en el servidor sin aplicarlo | — | `git fetch` | *Fetch…* |
 | Ver qué he cambiado | `svn status` | `git status` | Iconos / *Check for modifications* |
 | Ver las líneas cambiadas | `svn diff` | `git diff` | *Diff* |
 | Añadir un archivo nuevo | `svn add` | `git add` | *Add…* |

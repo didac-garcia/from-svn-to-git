@@ -44,6 +44,12 @@ Lo importante:
 - **Hasta que no haces push, nadie más ve tus commits.**
 - **`git add` se usa también para archivos modificados**, no solo para los nuevos. En SVN, `svn add` era solo para archivos nuevos.
 
+### Pull son dos pasos: fetch y merge
+
+`git pull` hace dos cosas seguidas: **trae** a tu repositorio los commits nuevos de GitHub (`git fetch`) y los **mezcla** con tu rama (`git merge`).
+
+`git fetch` hace solo la primera: descarga lo nuevo, pero **no toca tus archivos ni tu rama**. Sirve para ver qué han subido los demás antes de mezclarlo, y por eso los agentes lo usan a menudo. TortoiseGit también tiene un botón **Fetch…** además de **Pull…**. En SVN no había equivalente: `svn update` siempre traía y aplicaba a la vez.
+
 ### Si el push es rechazado
 
 Si alguien ha subido cambios después de tu último pull, GitHub rechaza el push con un mensaje tipo *"Updates were rejected because the remote contains work that you do not have locally"*. No pasa nada: hay que hacer pull (trae y mezcla sus cambios con los tuyos) y volver a hacer push. Normalmente el agente lo hace solo; a mano, **Pull** y **Push** en TortoiseGit.
