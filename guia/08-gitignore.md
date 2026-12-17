@@ -21,6 +21,10 @@ Ojo: el `.gitignore` solo afecta a archivos que Git **todavía no sigue**. Si un
 
 Git **no versiona carpetas**, solo archivos: una carpeta vacía no existe para Git.
 
+En la práctica, si el proyecto espera encontrar una carpeta (de recursos, de datos de prueba, de salida…) y en tu equipo está vacía, **no llegará a quien clone el repositorio**, y algo puede fallar porque la carpeta no está.
+
+La convención habitual es dejar dentro un archivo vacío llamado `.gitkeep`. Git no le da ningún significado especial: solo sirve para que la carpeta tenga algo que versionar.
+
 <!-- solo-github -->
 ---
 
