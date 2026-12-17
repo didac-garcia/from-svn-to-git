@@ -14,6 +14,7 @@ Con un agente de IA basta con pedirle lo de la columna *Quiero…*. Las demás c
 | Copia de trabajo | Carpeta de trabajo (*working directory*) |
 | `trunk` | `main` |
 | `branches/<rama>` | Rama `<rama>` (no es una carpeta) |
+| `tags/<versión>` | Tag `<versión>` (no es una carpeta) |
 | Revisión `r1500` | Commit `a3f9c21` (hash) |
 | `HEAD` (última revisión del servidor) | `HEAD` (commit en el que estás **tú**) |
 | — | Área de preparación (*staging*) |
@@ -43,6 +44,7 @@ Con un agente de IA basta con pedirle lo de la columna *Quiero…*. Las demás c
 | Crear una rama | `svn copy trunk branches/<rama>` | `git switch -c <rama>` | *Create Branch…* |
 | Cambiar de rama | `svn switch <url>` | `git switch <rama>` | *Switch/Checkout…* |
 | Publicar una rama nueva | (ya está en el servidor) | `git push -u origin <rama>` | *Push…* |
+| Marcar una versión publicada | `svn copy trunk tags/<versión>` | `git tag <versión>` + `git push origin <versión>` | *Create Tag…* + *Push…* (marca *Include Tags*) |
 | Mezclar una rama | `svn merge` | `git merge <rama>` (o un Pull Request) | *Merge…* |
 | Marcar un conflicto como resuelto | `svn resolve` / *Resolved…* | `git add <archivo>` | *Mark as resolved* |
 | Ignorar archivos | `svn:ignore` / *Add to ignore list* | archivo `.gitignore` | *Add to ignore list* |
