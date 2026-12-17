@@ -54,7 +54,7 @@ Lo importante:
 
 Si alguien ha subido cambios después de tu último pull, GitHub rechaza el push con un mensaje tipo *"Updates were rejected because the remote contains work that you do not have locally"*. No pasa nada: hay que hacer pull (trae y mezcla sus cambios con los tuyos) y volver a hacer push. Normalmente el agente lo hace solo; a mano, **Pull** y **Push** en TortoiseGit.
 
-Es lo mismo que en SVN cuando te decía *"out of date"* y tenías que hacer update antes de commit.
+Se parece al *"out of date"* de SVN, pero te lo encontrarás **mucho más a menudo**. SVN comprueba **archivo por archivo**: podías hacer commit aunque otros hubieran cambiado archivos distintos de los tuyos. Git comprueba **la rama entera**: basta con que alguien haya subido cualquier cosa a esa rama para que tu push se rechace, aunque no toque ninguno de tus archivos.
 
 ## Ver el historial
 
