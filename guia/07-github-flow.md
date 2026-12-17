@@ -25,7 +25,7 @@ gitGraph
 6. **Merge.** Cuando el PR está aprobado, se pulsa **Merge pull request** en GitHub. Los cambios entran en `main`.
 7. **Limpieza.** Borra la rama en GitHub (botón *Delete branch* del PR), vuelve a `main` en tu equipo y haz Pull.
 
-Si trabajas con un agente de IA, es habitual que haga él los pasos 1 a 4. Los pasos 5 y 6 son **siempre de personas**.
+Si trabajas con un agente de IA, como Claude Code o Cursor, es habitual que haga él los pasos 1 a 4. Los pasos 5 y 6 son **siempre de personas**.
 
 ## ¿Qué es exactamente un Pull Request?
 

@@ -17,7 +17,7 @@ Automatic merge failed; fix conflicts and then commit the result.
 
 ## Resolverlo con un agente de IA
 
-Lo más directo es pedírselo al agente de IA, por ejemplo:
+Lo más directo es pedírselo a un agente de IA, como Claude Code o Cursor, por ejemplo:
 
 > *Tengo un conflicto al traerme `main`. Combina los cambios de los dos lados con sentido y, si no está claro qué debe quedar, pregúntame. Comprueba que compila, explícame qué has hecho en cada archivo y no hagas el commit hasta que lo revise.*
 

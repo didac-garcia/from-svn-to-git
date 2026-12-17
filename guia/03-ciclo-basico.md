@@ -1,6 +1,6 @@
 # 3. El ciclo básico
 
-> **Cómo leer los comandos de esta Guía.** No hace falta que los teclees ni que los memorices: el día a día se lo pedirás a un **agente de IA**, y si prefieres hacerlo a mano tienes TortoiseGit. Los comandos aparecen para que **los reconozcas** cuando el agente los ejecute y sepas qué está haciendo.
+> **Cómo leer los comandos de esta Guía.** No hace falta que los teclees ni que los memorices: el día a día se lo puedes pedir a un **agente de IA**, como Claude Code o Cursor, y si prefieres hacerlo a mano o no usas agentes, tienes TortoiseGit. Los comandos aparecen para que **los reconozcas** cuando el agente los ejecute y sepas qué está haciendo.
 
 ## Las tres zonas (y el servidor)
 

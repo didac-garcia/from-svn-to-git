@@ -2,7 +2,7 @@
 
 Git tiene varias formas de "deshacer" y **no son intercambiables**. Lo que toca depende de **dónde está** el cambio que quieres deshacer.
 
-Al agente de IA basta con decirle qué quieres deshacer y él elige la forma adecuada. Este capítulo es para que entiendas qué hace en cada caso.
+A un agente de IA, como Claude Code o Cursor, basta con decirle qué quieres deshacer y él elige la forma adecuada. Este capítulo es para que entiendas qué hace en cada caso.
 
 ```mermaid
 flowchart TD

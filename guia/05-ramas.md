@@ -31,7 +31,7 @@ Si **no** chocan, Git sí te deja cambiar, y **los cambios se vienen contigo**: 
 
 ## Lo esencial
 
-Todo esto se lo pides al agente de IA tal cual: *«crea una rama para corregir el IVA»*, *«tráete lo último de main»*. La tabla te dice qué comando usará y, si prefieres hacerlo a mano, dónde está en TortoiseGit.
+Todo esto se lo puedes pedir tal cual a un agente de IA, como Claude Code o Cursor: *«crea una rama para corregir el IVA»*, *«tráete lo último de main»*. La tabla te dice qué comando usará y, si prefieres hacerlo a mano, dónde está en TortoiseGit.
 
 | Acción | Comando que verás | A mano en TortoiseGit |
 |---|---|---|

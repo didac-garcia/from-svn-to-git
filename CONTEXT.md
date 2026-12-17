@@ -11,8 +11,8 @@ Desarrollador con experiencia (a menudo muchos años) que hoy trabaja con SVN (n
 _Avoid_: usuario, lector, aprendiz, QA, tester
 
 **Agente de IA**:
-Herramienta de IA que trabaja directamente sobre la carpeta de trabajo del Alumno y ejecuta Git ella misma. Es la vía principal del Alumno para el día a día con Git; TortoiseGit queda como alternativa manual. Tras la primera mención en cada capítulo valen las formas cortas «la IA» o «el agente».
-_Avoid_: chat, asistente, nombres de producto concretos
+Herramienta de IA que trabaja directamente sobre la carpeta de trabajo del Alumno y ejecuta Git ella misma. En la empresa son Claude Code y Cursor. Es la vía principal del Alumno para el día a día con Git, pero no un requisito: TortoiseGit es una vía igual de válida para quien no usa agentes. La primera mención en cada capítulo nombra los productos («un agente de IA, como Claude Code o Cursor»); después valen las formas cortas «la IA» o «el agente».
+_Avoid_: chat, asistente
 
 ### Contenido
 

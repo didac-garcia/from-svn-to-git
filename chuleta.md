@@ -2,7 +2,7 @@
 
 Equivalencias rápidas. Para entender el porqué de cada una, consulta la [Guía](README.md#guía).
 
-Con un agente de IA basta con pedirle lo de la columna *Quiero…*. Las demás columnas sirven para reconocer el comando que usará o para hacerlo a mano con TortoiseGit.
+Con un agente de IA, como Claude Code o Cursor, basta con pedirle lo de la columna *Quiero…*. Las demás columnas sirven para reconocer el comando que usará o para hacerlo a mano con TortoiseGit.
 
 > Los nombres de los menús de TortoiseGit pueden variar si lo tienes en español.
 
