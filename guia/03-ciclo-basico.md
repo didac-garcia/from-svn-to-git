@@ -1,6 +1,6 @@
 # 3. El ciclo básico
 
-> **Cómo leer los comandos de esta Guía.** No hace falta que los teclees ni que los memorices: el día a día se lo pedirás a un **agente de IA**, y si prefieres hacerlo a mano tienes TortoiseGit. Los comandos aparecen para que **los reconozcas** cuando el agente los ejecute y sepas qué está haciendo.
+> **Cómo leer los comandos de esta Guía.** No hace falta que los teclees ni que los memorices: el día a día se lo puedes pedir a un **agente de IA**, como Claude Code o Cursor, y si prefieres hacerlo a mano o no usas agentes, tienes TortoiseGit. Los comandos aparecen para que **los reconozcas** cuando el agente los ejecute y sepas qué está haciendo.
 
 ## Las tres zonas (y el servidor)
 
@@ -44,11 +44,17 @@ Lo importante:
 - **Hasta que no haces push, nadie más ve tus commits.**
 - **`git add` se usa también para archivos modificados**, no solo para los nuevos. En SVN, `svn add` era solo para archivos nuevos.
 
+### Pull son dos pasos: fetch y merge
+
+`git pull` hace dos cosas seguidas: **trae** a tu repositorio los commits nuevos de GitHub (`git fetch`) y los **mezcla** con tu rama (`git merge`).
+
+`git fetch` hace solo la primera: descarga lo nuevo, pero **no toca tus archivos ni tu rama**. Sirve para ver qué han subido los demás antes de mezclarlo, y por eso los agentes lo usan a menudo. TortoiseGit también tiene un botón **Fetch…** además de **Pull…**. En SVN no había equivalente: `svn update` siempre traía y aplicaba a la vez.
+
 ### Si el push es rechazado
 
 Si alguien ha subido cambios después de tu último pull, GitHub rechaza el push con un mensaje tipo *"Updates were rejected because the remote contains work that you do not have locally"*. No pasa nada: hay que hacer pull (trae y mezcla sus cambios con los tuyos) y volver a hacer push. Normalmente el agente lo hace solo; a mano, **Pull** y **Push** en TortoiseGit.
 
-Es lo mismo que en SVN cuando te decía *"out of date"* y tenías que hacer update antes de commit.
+Se parece al *"out of date"* de SVN, pero te lo encontrarás **mucho más a menudo**. SVN comprueba **archivo por archivo**: podías hacer commit aunque otros hubieran cambiado archivos distintos de los tuyos. Git comprueba **la rama entera**: basta con que alguien haya subido cualquier cosa a esa rama para que tu push se rechace, aunque no toque ninguno de tus archivos.
 
 ## Ver el historial
 

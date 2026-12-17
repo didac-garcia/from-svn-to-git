@@ -13,7 +13,7 @@ No es un curso de Git desde cero: parte de lo que ya sabes de SVN y se centra en
 - **Si tienes tiempo**, lee la Guía en orden. Cada capítulo es corto.
 - **Si solo quieres saber "¿cómo hacía X en SVN?"**, ve directo a la [Chuleta](chuleta.md).
 
-La Guía se centra en los **conceptos**: qué cambia respecto a SVN y por qué. Para el día a día, la vía principal es pedírselo a un **agente de IA**; **TortoiseGit** queda como alternativa si prefieres hacerlo a mano. Los comandos `git` aparecen solo para que los **reconozcas** cuando el agente los proponga o los ejecute por ti; no hace falta memorizarlos.
+La Guía se centra en los **conceptos**: qué cambia respecto a SVN y por qué. Para el día a día, la vía principal es pedírselo a un **agente de IA**, como Claude Code o Cursor, que son los que se usan en la empresa. Si aún no usas agentes o prefieres hacerlo a mano, **TortoiseGit** es una vía igual de válida: no necesitas un agente para pasarte a Git. Los comandos `git` aparecen solo para que los **reconozcas** cuando el agente los proponga o los ejecute por ti; no hace falta memorizarlos.
 
 ## Guía
 

@@ -49,6 +49,8 @@ En SVN una rama es una **copia de carpeta** (`/trunk` → `/branches/mi-rama`), 
 
 En Git una rama es **solo una etiqueta que apunta a un commit**. Crearla cuesta nada, y al cambiar de rama Git reescribe los archivos de tu carpeta en el sitio. No hay subcarpetas `trunk/`, `branches/` ni `tags/`: la rama principal se llama `main`.
 
+Para marcar una versión publicada, en lugar de copiar a `tags/` se crea un **tag**: una etiqueta con nombre (por ejemplo `v2.3.0`) que apunta a un commit concreto. A diferencia de una rama, un tag no avanza: siempre señala el mismo commit. Como los commits, los tags se crean en local y hay que **subirlos** a GitHub con push.
+
 Por eso en Git se crean ramas para **todo**, incluso para cambios de una tarde. Lo verás en el [capítulo 5](05-ramas.md).
 
 ## Mismo nombre, distinto significado

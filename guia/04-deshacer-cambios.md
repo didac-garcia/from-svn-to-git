@@ -2,7 +2,7 @@
 
 Git tiene varias formas de "deshacer" y **no son intercambiables**. Lo que toca depende de **dónde está** el cambio que quieres deshacer.
 
-Al agente de IA basta con decirle qué quieres deshacer y él elige la forma adecuada. Este capítulo es para que entiendas qué hace en cada caso.
+A un agente de IA, como Claude Code o Cursor, basta con decirle qué quieres deshacer y él elige la forma adecuada. Este capítulo es para que entiendas qué hace en cada caso.
 
 ```mermaid
 flowchart TD
@@ -40,7 +40,7 @@ Se crea un **commit nuevo** que hace exactamente lo contrario del commit indicad
 - **Comando que verás:** `git revert <hash>`
 - **A mano en TortoiseGit:** **Show log** → botón derecho sobre el commit → **Revert change by this commit**. Después, **Push**.
 
-> También verás `git reset --hard`. Deshace hasta el último commit y **borra sin preguntar** todo lo que no esté en un commit, así que úsalo solo si de verdad quieres tirar esos cambios.
+> También verás `git reset --hard`. Es la orden más delicada de esta Guía. Sin más argumentos, **borra sin preguntar** todo lo que no esté en un commit, y eso no se puede recuperar. Con un destino (`git reset --hard HEAD~1`, o un hash), además **descarta commits enteros** de tu rama. Si el agente la propone, pídele antes que te diga exactamente qué se perderá.
 
 <!-- solo-github -->
 ---

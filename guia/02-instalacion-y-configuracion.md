@@ -4,7 +4,7 @@
 
 Necesitas dos programas, **en este orden**:
 
-1. **Git for Windows**: <https://git-scm.com/download/win>. Es Git en sí. Lo usan por debajo TortoiseGit, tu IDE y las herramientas de IA.
+1. **Git for Windows**: <https://git-scm.com/download/win>. Es Git en sí. Lo usan por debajo TortoiseGit, tu IDE y los agentes de IA, como Claude Code o Cursor.
 2. **TortoiseGit**: <https://tortoisegit.org/download/>. Es el equivalente de TortoiseSVN: menús con el botón derecho en el Explorador de Windows.
 
 Salvo que te indiquen otra cosa, en el instalador de Git for Windows puedes dejar las opciones por defecto.

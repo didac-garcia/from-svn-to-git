@@ -27,9 +27,11 @@ Al cambiar de rama, **Git reescribe los archivos de tu carpeta en el sitio**. No
 
 Si tienes cambios sin commit que chocan con la otra rama, Git no te dejará cambiar: haz commit antes o descártalos.
 
+Si **no** chocan, Git sí te deja cambiar, y **los cambios se vienen contigo**: siguen en tu carpeta, sin commit, ahora sobre la otra rama. Viniendo de una carpeta por rama no es lo que esperas, y es fácil acabar haciendo commit en la rama equivocada. Lo más sencillo es no cambiar de rama con trabajo a medias: haz commit o descártalo antes.
+
 ## Lo esencial
 
-Todo esto se lo pides al agente de IA tal cual: *«crea una rama para corregir el IVA»*, *«tráete lo último de main»*. La tabla te dice qué comando usará y, si prefieres hacerlo a mano, dónde está en TortoiseGit.
+Todo esto se lo puedes pedir tal cual a un agente de IA, como Claude Code o Cursor: *«crea una rama para corregir el IVA»*, *«tráete lo último de main»*. La tabla te dice qué comando usará y, si prefieres hacerlo a mano, dónde está en TortoiseGit.
 
 | Acción | Comando que verás | A mano en TortoiseGit |
 |---|---|---|
